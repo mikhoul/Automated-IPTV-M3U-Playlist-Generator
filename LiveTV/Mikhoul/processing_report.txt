@@ -1,6 +1,6 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-17 23:07:33
+Generated: 2026-12-18 23:08:08
 ============================================================
 
 PROCESSING STATISTICS
@@ -9,20 +9,20 @@ Total Lines Processed: 3018
 Total Channels Found: 1183
 Parsing Errors: 0
 Urls Validated: 949
-Active Urls: 621
-Geo Blocked Urls: 79
-Validation Time: 158.5004141330719
-Inactive By Error: {'http_404': 130, 'http_400': 8, 'invalid_content': 16, 'inactive': 44, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1, 'http_429': 116}
-Total Processing Time: 165.33533596992493
-Final Channel Count: 621
+Active Urls: 644
+Geo Blocked Urls: 85
+Validation Time: 167.45193099975586
+Inactive By Error: {'http_404': 127, 'http_400': 8, 'invalid_content': 16, 'inactive': 45, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1, 'http_429': 95}
+Total Processing Time: 173.09218406677246
+Final Channel Count: 644
 Source Urls Processed: 8
 Total Skipped Urls: 107
 
 CHANNEL DISTRIBUTION
 --------------------
-Music: 52 channels
+Music: 53 channels
 Cinéma: 49 channels
-Uncategorized: 48 channels
+Uncategorized: 49 channels
 Sports: 42 channels
 Généraliste: 30 channels
 Divertissement: 25 channels
@@ -41,6 +41,8 @@ General: 11 channels
 Jeunesse: 10 channels
 Régionale: 10 channels
 À Binge-Watch: 10 channels
+Kids & Family: 10 channels
+Classic TV: 9 channels
 Séries et Divertissements: 8 channels
 Crime: 8 channels
 Lifestyle: 8 channels
@@ -57,22 +59,22 @@ Documentaire: 5 channels
 Informations Françaises: 4 channels
 Anime: 4 channels
 Documentary: 4 channels
+Outdoor: 4 channels
 Sports & Auto: 4 channels
 Comédie: 4 channels
 Communautaire: 3 channels
 Sport Thématique: 3 channels
 Style de vie/Pratique: 3 channels
 Télé réalité: 3 channels
-Outdoor: 3 channels
 Nouveau sur Pluto TV: 3 channels
 Découverte: 2 channels
 Locale: 2 channels
 Classic;Comedy: 2 channels
 General;Public: 2 channels
 Educatif: 1 channels
+Réréalité: 1 channels
 Film: 1 channels
 Comedie: 1 channels
-Réréalité: 1 channels
 Affaires Publiques: 1 channels
 Thématique: 1 channels
 Cuisine: 1 channels
@@ -83,25 +85,26 @@ Education;Kids: 1 channels
 Legislative: 1 channels
 Animation;Kids: 1 channels
 Auto: 1 channels
-Comedy;Movies: 1 channels
 Classic;Movies: 1 channels
 Documentary;Series: 1 channels
 Outdoor;Sports: 1 channels
+Comedy;Movies: 1 channels
 Comedy;Series: 1 channels
-Shop: 1 channels
 Weather: 1 channels
+Shop: 1 channels
 Relax: 1 channels
+Sci-Fi & Action: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 8 channels
-HTTP 404 Errors: 130 channels
-HTTP 429 Errors: 116 channels
+HTTP 404 Errors: 127 channels
+HTTP 429 Errors: 95 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 4 channels
-Inactive: 44 channels
+Inactive: 45 channels
 Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
