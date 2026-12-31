@@ -1,20 +1,20 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-30 01:00:17
+Generated: 2026-12-31 00:41:44
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3025
-Total Channels Found: 1211
+Total Lines Processed: 3023
+Total Channels Found: 1210
 Parsing Errors: 0
-Urls Validated: 979
-Active Urls: 312
-Geo Blocked Urls: 89
-Validation Time: 156.29111647605896
-Inactive By Error: {'http_429': 531, 'http_404': 58, 'http_400': 7, 'inactive': 43, 'invalid_content': 16, 'http_504': 2, 'http_502': 1, 'http_503': 8, 'http_500': 1}
-Total Processing Time: 163.39738607406616
-Final Channel Count: 312
+Urls Validated: 978
+Active Urls: 304
+Geo Blocked Urls: 81
+Validation Time: 109.39126801490784
+Inactive By Error: {'http_429': 541, 'http_400': 7, 'inactive': 41, 'http_404': 57, 'invalid_content': 16, 'http_504': 2, 'http_502': 1, 'http_503': 8, 'http_500': 1}
+Total Processing Time: 117.20122528076172
+Final Channel Count: 304
 Source Urls Processed: 8
 Total Skipped Urls: 110
 
@@ -24,10 +24,10 @@ Uncategorized: 48 channels
 General: 39 channels
 Généraliste: 30 channels
 Music: 30 channels
-Actualités: 19 channels
-Cinéma: 18 channels
+Cinéma: 17 channels
 TNT: 14 channels
-News: 13 channels
+Actualités: 13 channels
+News: 12 channels
 Sport Multiplex: 11 channels
 Régionale: 10 channels
 Sports: 8 channels
@@ -38,6 +38,7 @@ Informations Françaises: 4 channels
 Communautaire: 3 channels
 Sport Thématique: 3 channels
 Style de vie/Pratique: 3 channels
+À Binge-Watch: 3 channels
 Découverte: 2 channels
 Locale: 2 channels
 Lifestyle: 2 channels
@@ -45,40 +46,38 @@ Kids: 2 channels
 Outdoor: 2 channels
 Classic;Movies: 2 channels
 General;Public: 2 channels
-Anime & Gaming, Kids & Family: 2 channels
-True Crime: 2 channels
+Séries Policières: 2 channels
 Educatif: 1 channels
+Réréalité: 1 channels
 Comedie: 1 channels
 Film: 1 channels
-Réréalité: 1 channels
-Cuisine: 1 channels
 Affaires Publiques: 1 channels
-Thématique: 1 channels
 Quebec TV: 1 channels
+Cuisine: 1 channels
+Thématique: 1 channels
 Sport: 1 channels
 Etrangère: 1 channels
 Movies: 1 channels
 Animation: 1 channels
 Movies;Series: 1 channels
-Education;Kids: 1 channels
-Legislative: 1 channels
 Animation;Kids: 1 channels
+Legislative: 1 channels
+Education;Kids: 1 channels
 Outdoor;Sports: 1 channels
 Shop: 1 channels
 Relax: 1 channels
-Hit TV: 1 channels
-Daytime TV: 1 channels
+Nouveau sur Pluto TV: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 7 channels
-HTTP 404 Errors: 58 channels
-HTTP 429 Errors: 531 channels
+HTTP 404 Errors: 57 channels
+HTTP 429 Errors: 541 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 2 channels
-Inactive: 43 channels
+Inactive: 41 channels
 Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
