@@ -1,46 +1,46 @@
 #EXTM3U
 #PLAYLIST:M3U Playlist for Mikhoul
 #EXTENC:UTF-8
-#CREATED:2027-01-01T00:58:18.700014
-#TOTAL-CHANNELS:306
+#CREATED:2027-01-02T00:57:44.464045
+#TOTAL-CHANNELS:311
 
 # --- Actualités (19 channels) ---
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AeVRfbB.png" group-title="Actualités" tvg-id="CBCCBMTMontreal.ca",CBMT-DT - CBC Montreal (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0vLVIWr.jpg" group-title="Actualités" tvg-id="GlobalNewsMontreal.ca" tvg-language="en",CKMI-DT - Global News Montreal (720p)
-https://live.corusdigitaldev.com/groupa/live/6bfb7f13-9d9d-4211-9c50-fb56330e4ccd/live.isml/.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Bb1ZiR6.jpg" group-title="Actualités" tvg-id="ICIRadioCanadaRDI.ca",ICI RDI (Adaptative) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Bb1ZiR6.jpg" group-title="Actualités" tvg-id="ICIRadioCanadaRDI.ca",ICI RDI (Audio) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704026/canrdi/master_dv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AeVRfbB.png" group-title="Actualités" tvg-id="CBCCBMTMontreal.ca",CBMT-DT - CBC Montreal (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0vLVIWr.jpg" group-title="Actualités" tvg-id="GlobalNewsMontreal.ca" tvg-language="en",CKMI-DT - Global News Montreal (720p)
+https://live.corusdigitaldev.com/groupa/live/6bfb7f13-9d9d-4211-9c50-fb56330e4ccd/live.isml/.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Bb1ZiR6.jpg" group-title="Actualités" tvg-id="ICIRadioCanadaRDI.ca",ICI RDI (Adaptative) (OPT-2)
 https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6cESMfj.png" group-title="Actualités" tvg-id="LeCanalNouvelles.ca",LCN (Audio) [Geo-blocked]
-https://tvalive.akamaized.net/hls/live/2014213/tvan01/audio_0_eng.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6cESMfj.png" group-title="Actualités" tvg-id="LeCanalNouvelles.ca",LCN (720p) [Geo-blocked]
 https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6cESMfj.png" group-title="Actualités" tvg-id="LeCanalNouvelles.ca",LCN (Audio) [Geo-blocked]
+https://tvalive.akamaized.net/hls/live/2014213/tvan01/audio_0_eng.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jMaP3wK.png" group-title="Actualités" tvg-language="en",CJNT-DT - CityNews Montreal 6pm a 11pm (Non 24/7)
 https://citynewsregional.akamaized.net/hls/live/553720/CityNews-Montreal/master.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD490000195_20241015T042818SQUARE.png" group-title="Actualités" tvg-id="FRBD490000195",Reuters
-https://amg00453-reuters-amg00453c1-samsung-fr-2112.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600004SS_20250415T020856SQUARE.png" group-title="Actualités" tvg-id="FR2600004SS" tvg-language="en",Euronews EN DIRECT
 https://euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6564-restreaming/bitok/eyJzdGlkIjoiNzM3YjA1ZTktNmVlZi00ZTAzLWFjZTQtZWYzODM4OGFjNjQwIiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjoxfQ==/live/eds/euronews-fr/26032/euronews-fr.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=1&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rating=12&ads.rtv_channel_name=euronews-live-fra_fr&ads.rtv_content_id=6564&ads.rtv_language=fr&channel_id=6564&publishing_platform_id=1&tenant_identifier=rtv
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400004VF_20250603T004911SQUARE.png" group-title="Actualités" tvg-id="FR1400004VF" tvg-language="en",Bloomberg TV+
 https://995e2d68.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9CbG9vbWJlcmdUVkZyYW5jZV9ITFM/playlist.m3u8?ads.wurl_channel=2029&ads.wurl_name=BloombergTVFrance&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR23000013B_20251118T015405SQUARE.png" group-title="Actualités" tvg-id="FR23000013B",Al Jazeera [Geo-blocked]
-https://pb-8habnmkpu3a1u.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8habnmkpu3a1u/AlJazeera_GB.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR23000013B&ads.ssai_vendor=SSSLIVE&pb_type=pb-8habnmkpu3a1u_akamai_mediatailor
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300005WY_20241015T042807SQUARE.png" group-title="Actualités" tvg-id="FR300005WY",RMC TALK INFO
-https://d18ee33zhgsdbo.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-vqhna4jcmktbs/RMC_TALK_INFO_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR300005WY&ads.ssai_vendor=SSSLIVE&pb_type=pb-vqhna4jcmktbs_cloudfront_mediatailor
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD490000195_20241015T042818SQUARE.png" group-title="Actualités" tvg-id="FRBD490000195",Reuters
+https://amg00453-reuters-amg00453c1-samsung-fr-2112.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3400002VW_20250624T020534SQUARE.png" group-title="Actualités" tvg-id="FR3400002VW" tvg-language="en",Sky News International
 https://dqco14bu26p3z.cloudfront.net/30505/88818604/hls/master.m3u8?ads.xumo_channelId=88818604&ads.xumo_streamId=88818604&ads.caid=SkyNewsAmericas&ads.csid=samsungtvplus_fr_skynewsamericas_ssai&ads.sfid=&ads.afid=SkyNewsAmericas&ads.xumo_platform=samsung&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=&ads._fw_did=test&ads._fw_content_category=IAB12&ads._fw_content_genre=News&ads._fw_content_language=en&ads._fw_content_rating=tv-PG&ads._fw_deviceMake=samsung&ads._fw_gdpr=&ads._fw_gdpr_consent=x&ads._fw_h_x_country=FR&ads.appVersion=&ads.appName=x&ads.xumo_contentId=&ads.xumo_contentName=&ads.xumo_providerId=0&ads.xumo_providerName=0&ads.xumo_adsystem=mediatailor&ads.xumo_channelName=&ads.tpcl=MIDROLL&ads._fw_app_store_url=x
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png" group-title="Actualités" tvg-id="FRBD410000783" tvg-language="en",BFM TV
-https://dz734cj5diabs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm79xl5hssb6a/BFMTV_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD410000783&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm79xl5hssb6a_cloudfront_mediatailor
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100006OC_20241015T040218SQUARE.png" group-title="Actualités" tvg-id="FRBD4100006OC",BFM Business
-https://d3k1hz1izayob5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-i85f6w1ktzvb3/BFM_Buisness_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100006OC&ads.ssai_vendor=SSSLIVE&pb_type=pb-i85f6w1ktzvb3_cloudfront_mediatailor
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400003Y0_20241015T040216SQUARE.png" group-title="Actualités" tvg-id="FR1400003Y0",BFM 2
 https://doqummfqb4smz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm8ret4yib2ue/BFM2_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1400003Y0&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm8ret4yib2ue_cloudfront_mediatailor
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD410000783_20251209T004432SQUARE.png" group-title="Actualités" tvg-id="FRBD410000783" tvg-language="en",BFM TV
+https://dz734cj5diabs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-qm79xl5hssb6a/BFMTV_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD410000783&ads.ssai_vendor=SSSLIVE&pb_type=pb-qm79xl5hssb6a_cloudfront_mediatailor
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300005WY_20241015T042807SQUARE.png" group-title="Actualités" tvg-id="FR300005WY",RMC TALK INFO
+https://d18ee33zhgsdbo.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-vqhna4jcmktbs/RMC_TALK_INFO_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR300005WY&ads.ssai_vendor=SSSLIVE&pb_type=pb-vqhna4jcmktbs_cloudfront_mediatailor
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR23000013B_20251118T015405SQUARE.png" group-title="Actualités" tvg-id="FR23000013B",Al Jazeera [Geo-blocked]
+https://pb-8habnmkpu3a1u.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-8habnmkpu3a1u/AlJazeera_GB.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR23000013B&ads.ssai_vendor=SSSLIVE&pb_type=pb-8habnmkpu3a1u_akamai_mediatailor
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1800005X0_20251013T054015SQUARE.png" group-title="Actualités" tvg-id="FR1800005X0" tvg-language="en",TV5 Monde Info
 https://pb-a5i9zgtazdx32.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-a5i9zgtazdx32/tvfm.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FR1800005X0&ads.ssai_vendor=SSSLIVE&pb_type=pb-a5i9zgtazdx32_akamai_mediatailor
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100006OC_20241015T040218SQUARE.png" group-title="Actualités" tvg-id="FRBD4100006OC",BFM Business
+https://d3k1hz1izayob5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-i85f6w1ktzvb3/BFM_Buisness_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=x&ads.app_name=x&ads.cdn=cf&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100006OC&ads.ssai_vendor=SSSLIVE&pb_type=pb-i85f6w1ktzvb3_cloudfront_mediatailor
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100010ZZ_20241015T042850SQUARE.png" group-title="Actualités" tvg-id="FRBD4100010ZZ",Tech & Co
 https://pb-ymrssnfjphw19.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ymrssnfjphw19/Tech_and_Co_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD4100010ZZ&ads.ssai_vendor=SSSLIVE&pb_type=pb-ymrssnfjphw19_akamai_mediatailor
 
@@ -56,79 +56,93 @@ https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Animation;Kids" tvg-id="MrBeanAnimated.uk@English",Mr Bean Animated (1080p)
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 
-# --- Cinéma (19 channels) ---
-#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2.png" group-title="Cinéma",LG 1:FILM
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954
+# --- Cinéma (18 channels) ---
 #EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1_800x200_white_5.png" group-title="Cinéma",LG 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12782
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1film_epg_white_2.png" group-title="Cinéma",LG 1:FILM
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954
 #EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/logo/1600x400/lg1spt_epg_white_3.png" group-title="Cinéma",LG 1:SPOTLIGHT
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13956
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Cinéma" tvg-id="FRBC800001X0",FREQUENCE NOVELAS
-https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/6ba705_157c0663b69041e0a7c5b543e83f53e0~mv2.png" group-title="Cinéma" tvg-id="FRBD19000095S",CINE WESTERN
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/6ba705_5193d9a37da44d3898aed28bb9177835~mv2.png" group-title="Cinéma" tvg-id="FRBB340000115",EMOTION'L
-https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Cinéma" tvg-id="FRBC800001X0",FREQUENCE NOVELAS
+https://amg00711-zylo-amg00711c4-rakuten-us-769.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Cinéma" tvg-id="FR3000139Z",SONY ONE HITS ACTION
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/6ba705_4a8e930e0e1e4231b059e29e951d15ad~mv2.png" group-title="Cinéma" tvg-id="FRBB39000020C",CINE NANAR
+https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Cinéma" tvg-id="FR300009JQ",SONY ONE HITS COMEDIE
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Cinéma" tvg-id="FR300011G9",SONY ONE FAVORIS
 https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Cinéma" tvg-id="FRBB4600002K5",SCREAM'IN
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/6ba705_4a8e930e0e1e4231b059e29e951d15ad~mv2.png" group-title="Cinéma" tvg-id="FRBB39000020C",CINE NANAR
-https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR42000023H_20251209T004507SQUARE.png" group-title="Cinéma" tvg-id="FR42000023H",Moviesphere [Geo-blocked]
-https://amg00353-amg00353c72-samsung-fr-10408.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherefravtt-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA1000009KO_20241106T142654SQUARE.png" group-title="Cinéma" tvg-id="FRBA1000009KO",Brefcinema
-https://c3776ebb1c7742cb9c0191b41b8b2432.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-fr_Brefcinema/playlist.m3u8?ads.wurl_channel=981&ads.wurl_name=Brefcinema&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR13000020W_20250819T032458SQUARE.png" group-title="Cinéma" tvg-id="FR13000020W",100% Cinema
-https://amg02162-amg02162c3-samsung-fr-8106.playouts.now.amagi.tv/playlist/amg02162-newenconnect-cinemachannel-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600007CB_20250415T020909SQUARE.png" group-title="Cinéma" tvg-id="FR2600007CB" tvg-language="en",Top Films - Rakuten TV
-https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=top-movies-rakuten-tv_fr&ads.rtv_content_id=5986&ads.rtv_language=fr&channel_id=5986&publishing_platform_id=1&tenant_identifier=rtv
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/6ba705_5193d9a37da44d3898aed28bb9177835~mv2.png" group-title="Cinéma" tvg-id="FRBB340000115",EMOTION'L
+https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600001PI_20251230T031018SQUARE.png" group-title="Cinéma" tvg-id="FR2600001PI" tvg-language="en",Famille - Rakuten TV
 https://family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=family-rakuten-tv_fr&ads.rtv_content_id=6206&ads.rtv_language=fr&channel_id=6206&publishing_platform_id=1&tenant_identifier=rtv
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA2200010VN_20260127T040227SQUARE.png" group-title="Cinéma" tvg-id="FRBA2200010VN",MyTime Movie Network
-https://samsunguk-appletree-mytimefrance-samsungfr-69xit.amagi.tv/playlist/samsunguk-appletree-mytimefrance-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA1000009KO_20241106T142654SQUARE.png" group-title="Cinéma" tvg-id="FRBA1000009KO",Brefcinema
+https://c3776ebb1c7742cb9c0191b41b8b2432.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-fr_Brefcinema/playlist.m3u8?ads.wurl_channel=981&ads.wurl_name=Brefcinema&ads.coppa=0&ads.psid=test&ads.targetopt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.privacy_values=x
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600007CB_20250415T020909SQUARE.png" group-title="Cinéma" tvg-id="FR2600007CB" tvg-language="en",Top Films - Rakuten TV
+https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.app_bundle=G15147002586&ads.app_name=x&ads.app_store_url=x&ads.content_livestream=0&ads.device_lmt=0&ads.did=test&ads.gdpr_consent=x&ads.ifa_type=tifa&ads.inv_partner_domain=rakuten.tv&ads.market=fr&ads.platform=samsung_tvplus&ads.pod_type=playerpage_midroll&ads.privacy_values=x&ads.rtv_channel_name=top-movies-rakuten-tv_fr&ads.rtv_content_id=5986&ads.rtv_language=fr&channel_id=5986&publishing_platform_id=1&tenant_identifier=rtv
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR42000023H_20251209T004507SQUARE.png" group-title="Cinéma" tvg-id="FR42000023H",Moviesphere [Geo-blocked]
+https://amg00353-amg00353c72-samsung-fr-10408.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherefravtt-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2300001UQ_20250121T012933SQUARE.png" group-title="Cinéma" tvg-id="FRBD2300001UQ",Family Club
 https://det2odutvx3tz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xjqxed9wi5nj8/FamilyClub_FR.m3u8?ads.device_did=test&ads.device_dnt=0&ads.app_domain=x&ads.app_name=x&ads.consent=x&ads.ssai_vendor=SSSLIVE&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBD2300001UQ
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR13000020W_20250819T032458SQUARE.png" group-title="Cinéma" tvg-id="FR13000020W",100% Cinema
+https://amg02162-amg02162c3-samsung-fr-8106.playouts.now.amagi.tv/playlist/amg02162-newenconnect-cinemachannel-samsungfr/playlist.m3u8?ads.did=test&ads.dnt=0&ads.app_domain=x&ads.app_name=x&ads.tc_string=x&ads.coppa=0
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBB39000020C_20250902T003655SQUARE.png" group-title="Cinéma" tvg-id="FRBB39000020C",Ciné Nanar
 https://pb-lq736ihionrbw.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-lq736ihionrbw/Cinenanar_FR.m3u8?ads.ads_cdn=ak&ads.app_domain=x&ads.app_name=x&ads.cdn=ak&ads.consent=x&ads.device_did=test&ads.device_dnt=0&ads.privacy_values=x&ads.private1=x&ads.service_id=FRBB39000020C&ads.ssai_vendor=SSSLIVE&pb_type=pb-lq736ihionrbw_akamai_mediatailor
 
 # --- Classic;Movies (2 channels) ---
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Classic;Movies" tvg-id="TCM.us@West",TCM West (720p) [Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Classic;Movies" tvg-id="TCM.us@East",TCM (720p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Classic;Movies" tvg-id="TCM.us@West",TCM West (720p) [Geo-blocked]
+https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 
 # --- Comedie (1 channels) ---
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7rZhGIl.png" group-title="Comedie",Noovo Comédies
 https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8
 
 # --- Communautaire (3 channels) ---
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5Pq17aU.jpg" group-title="Communautaire" tvg-language="fr",Csur la télé ch 2 - Vaudreuil-Dorion  (1080p) [Geo-blocked]
+https://stream.castr.com/655a9019e6c4692b56396b6d/live_ee53b1d08d9511ee89c1a3cd362d5ce1/index.fmp4.m3u8|Referer=https://player.castr.com/
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w9XCbWX.jpg" group-title="Communautaire" tvg-language="en",TVRS - Longueuil (1080p) [Geo-blocked]
 https://stream.castr.com/63bf0d473321d4909a3876ad/live_d6983bc091e611edbddd7fe8982d8daf/index.fmp4.m3u8|Referer=https://player.castr.com/
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5Pq17aU.jpg" group-title="Communautaire" tvg-language="fr",Csur la télé ch 1 - Vaudreuil-Dorion (1080p) [Geo-blocked]
 https://stream.castr.com/655a9019e6c4692b56396b6d/live_f88ae0808c9911ee9d20297cbe04ce6d/index.fmp4.m3u8|Referer=https://player.castr.com/
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5Pq17aU.jpg" group-title="Communautaire" tvg-language="fr",Csur la télé ch 2 - Vaudreuil-Dorion  (1080p) [Geo-blocked]
-https://stream.castr.com/655a9019e6c4692b56396b6d/live_ee53b1d08d9511ee89c1a3cd362d5ce1/index.fmp4.m3u8|Referer=https://player.castr.com/
 
 # --- Cuisine (1 channels) ---
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YVmkt8p.png" group-title="Cuisine" tvg-id="Zeste.ca",Zeste (En Debrouillage) [Geo-blocked]
 https://vmediazeste.akamaized.net/no/V-ZESTE/V-ZESTE.isml/V-ZESTE.m3u8
 
+# --- Daytime TV (4 channels) ---
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/5f489abb-a71e-425f-b276-16d6614f6601/FilmRiseHotOnes_Logo_Color.png" group-title="Daytime TV" tvg-id="6430aa45fc3be5947780904e-6582a1316b91be4547aa153c" tvg-name="Hot Ones",Hot Ones
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6582a1316b91be4547aa153c.m3u8?X-Plex-Token=TtXzxLKeNg5xCWyzUjAp
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png" group-title="Daytime TV" tvg-id="6430aa45fc3be5947780904e-66e4cbef38de9754b6b13e90" tvg-name="Dr. Phil",Dr. Phil
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-66e4cbef38de9754b6b13e90.m3u8?X-Plex-Token=TtXzxLKeNg5xCWyzUjAp
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png" group-title="Daytime TV" tvg-id="6430aa45fc3be5947780904e-60db63d29ec966002c9ea6f0" tvg-name="Made In Hollywood",Made In Hollywood
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-60db63d29ec966002c9ea6f0.m3u8?X-Plex-Token=TtXzxLKeNg5xCWyzUjAp
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/3a242311-fe7c-456d-98d8-ab532174fe23/YA_QUE_LOGO_-_RICHARD_MAROKO.png" group-title="Daytime TV" tvg-id="6430aa45fc3be5947780904e-63ae3c6c6d1144b79ce12224" tvg-name="Ya Que La Vérité La Chaine",Ya Que La Vérité La Chaine [Geo-blocked]
+https://jmp2.uk/plex-6430aa45fc3be5947780904e-63ae3c6c6d1144b79ce12224.m3u8
+
 # --- Documentary (5 channels) ---
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png" group-title="Documentary" tvg-id="AmericanHeroesChannel.us@SD" tvg-language="en",American Heroes Channel (720p)
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+#EXTINF:-1 tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="Documentary" tvg-id="AutenticHistory.de@SD",Autentic History (1080p)
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentary" tvg-id="LoveNature.ca@4K" tvg-resolution="2160p",Love Nature 4K (2160p) [Geo-blocked]
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" group-title="Documentary" tvg-id="INWILD.nl@SD",INWILD (1080p)
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="Documentary" tvg-id="AutenticHistory.de@SD",Autentic History (1080p)
-https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="Documentary" tvg-id="LoveNature.ca@HD" tvg-resolution="1080p",Love Nature HD (1080p)
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+
+# --- Drama TV (2 channels) ---
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/87c21306-6c50-40f1-bd4d-6f8c3f22c02a/FilmRise_BingeWatch_1500x1000_logo_light.png" group-title="Drama TV" tvg-id="6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c871" tvg-name="FilmRise Binge Watch",FilmRise Binge Watch [Geo-blocked]
+https://jmp2.uk/plex-6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c871.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/cc0951e8-548c-48ef-afcd-82d7eca657c0/Plex_FilmRise_S__ries_Color_Logo.png" group-title="Drama TV" tvg-id="6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c870" tvg-name="FilmRise Série Populaire",FilmRise Série Populaire [Geo-blocked]
+https://jmp2.uk/plex-6430aa45fc3be5947780904e-65e9d0ad8fe4ef7053c3c870.m3u8
 
 # --- Découverte (2 channels) ---
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kJjHW61/frdocs.png" group-title="Découverte" tvg-id="FranceTVDocs.fr" tvg-language="en",FRANCE TV DOCS
@@ -152,81 +166,79 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/rtl/be/belrtl.
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FNzVlkT.png" group-title="Film",Noovo Cinéma
 https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8
 
-# --- General (39 channels) ---
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xflShTG.png" group-title="General" tvg-id="CBCTelevision.ca@CBATDT",CBC Television CBAT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NFts1uU.png" group-title="General" tvg-id="CBCTelevision.ca@CBETDT",CBC Television CBET-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBLTDT",CBC Television CBLT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+# --- General (38 channels) ---
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jdlYY4t.png" group-title="General" tvg-id="CBCTelevision.ca@CBHTDT",CBC Television CBHT-DT (720p) [Geo-blocked]
 https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PWGVjsg.png" group-title="General" tvg-id="CBCTelevision.ca@CBKTDT",CBC Television CBKT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NFts1uU.png" group-title="General" tvg-id="CBCTelevision.ca@CBETDT",CBC Television CBET-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xflShTG.png" group-title="General" tvg-id="CBCTelevision.ca@CBATDT",CBC Television CBAT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBLTDT",CBC Television CBLT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBCTDT",CBC Television CBCT-DT (720p) [Geo-blocked]
 https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBNTDT",CBC Television CBNT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ocq1x2B.png" group-title="General" tvg-id="CBCTelevision.ca@CBRTDT",CBC Television CBRT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png" group-title="General" tvg-id="CBCTelevision.ca@CBUTDT",CBC Television CBUT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aWNHg5z.png" group-title="General" tvg-id="CBCTelevision.ca@CBWTDT",CBC Television CBWT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBXTDT",CBC Television CBXT-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EHGOQhj.png" group-title="General" tvg-id="CBCTelevision.ca@CFYKDT",CBC Television CFYK-DT (720p) [Geo-blocked]
-https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/di3XX5L.png" group-title="General" tvg-id="AzStarTV.ca@SD" tvg-language="en",Az Star TV (1080p)
-http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PWGVjsg.png" group-title="General" tvg-id="CBCTelevision.ca@CBKTDT",CBC Television CBKT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v3DJUa8.png" group-title="General" tvg-id="CBCTelevision.ca@CBOTDT",CBC Television CBOT-DT
 http://204.15.194.229:5004/auto/v5.1
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/CBUT_Logo_%28cleaned_up_ver%29.png" group-title="General" tvg-id="CBCTelevision.ca@CBUTDT",CBC Television CBUT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ocq1x2B.png" group-title="General" tvg-id="CBCTelevision.ca@CBRTDT",CBC Television CBRT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/CBC_Logo_1992-Present.svg/960px-CBC_Logo_1992-Present.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBXTDT",CBC Television CBXT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aWNHg5z.png" group-title="General" tvg-id="CBCTelevision.ca@CBWTDT",CBC Television CBWT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/CBNT-DT_2017.svg/960px-CBNT-DT_2017.svg.png" group-title="General" tvg-id="CBCTelevision.ca@CBNTDT",CBC Television CBNT-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/di3XX5L.png" group-title="General" tvg-id="AzStarTV.ca@SD" tvg-language="en",Az Star TV (1080p)
+http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EHGOQhj.png" group-title="General" tvg-id="CBCTelevision.ca@CFYKDT",CBC Television CFYK-DT (720p) [Geo-blocked]
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Citytv_logo.svg/960px-Citytv_logo.svg.png" group-title="General" tvg-id="Citytv.ca@HD" tvg-language="en",Citytv
 http://204.15.194.229:5004/auto/v57.1
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ArRZRM3.png" group-title="General" tvg-id="GaundaPunjabTV.ca@SD" tvg-language="en",Gaunda Punjab TV (720p)
 http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-language="fr",Ici Radio-Canada Tele CBFT-DT (1080p) [Geo-blocked]
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-language="fr",Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/1f798e8.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBLFTDT" tvg-language="fr",Ici Radio-Canada Tele CBLFT-DT [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-language="fr",Ici Radio-Canada Tele CBAFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-language="fr",Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/960px-ICI_Saskatchewan_logo_2018.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-language="fr",Ici Radio-Canada Tele CBKFT-DT [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/373Y8Py.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBOFTDT" tvg-language="fr",Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Ek1Ohj6.png" group-title="General" tvg-id="DesheBidesheTV.ca@SD" tvg-language="en",DesheBideshe TV
-https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-language="fr",Ici Radio-Canada Tele CBVT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-language="fr",Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBUFTDT" tvg-language="fr",Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xN4Valg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-language="fr",Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/1B3d8Jc.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CJBRDT" tvg-language="fr",Ici Radio-Canada Tele CJBR-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CKTMDT" tvg-language="fr",Ici Radio-Canada Tele CKTM-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CKSHDT" tvg-language="fr",Ici Radio-Canada Tele CKSH-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CKTVDT" tvg-language="fr",Ici Radio-Canada Tele CKTV-DT [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
-#EXTINF:-1 tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="General" tvg-id="AyazTV.az@SD" tvg-language="en",Ayaz TV (1080p)
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7bQPJOd.png" group-title="General" tvg-id="GTNCanada.ca@SD" tvg-language="fr",GTN Canada (1080i) [Geo-blocked]
 https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="General" tvg-id="NTDTVCanada.us@East",NTD TV Canada
-https://live.ntdtv.com/mllive860/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="General" tvg-id="NTDTVCanada.us@West",NTD TV Canada West
-https://live.ntdtv.com/cwlive220/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="General" tvg-id="AyazTV.az@SD" tvg-language="en",Ayaz TV (1080p)
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/373Y8Py.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBOFTDT" tvg-language="fr",Ici Radio-Canada Tele CBOFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBUFTDT" tvg-language="fr",Ici Radio-Canada Tele CBUFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1B3d8Jc.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CJBRDT" tvg-language="fr",Ici Radio-Canada Tele CJBR-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-language="fr",Ici Radio-Canada Tele CBWFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xN4Valg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-language="fr",Ici Radio-Canada Tele CBXFT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-language="fr",Ici Radio-Canada Tele CBVT-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CKSHDT" tvg-language="fr",Ici Radio-Canada Tele CKSH-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CKTMDT" tvg-language="fr",Ici Radio-Canada Tele CKTM-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="General" tvg-id="IciRadioCanadaTele.ca@CKTVDT" tvg-language="fr",Ici Radio-Canada Tele CKTV-DT [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FzM95rH.png" group-title="General" tvg-id="NACTV.ca@SD" tvg-language="en",NACTV
 https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KQtQg5y.png" group-title="General" tvg-id="NTV.ca@CJONDT",NTV (Canada) (480p)
-https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/50JzsmH.png" group-title="General" tvg-id="PBCTapeshTV.us@SD" tvg-language="en",PBC Tapesh TV (720p)
 https://iptv.tapesh.tv/tapesh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="General" tvg-id="NTDTVCanada.us@West",NTD TV Canada West
+https://live.ntdtv.com/cwlive220/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG" group-title="General" tvg-id="NTV.ca@CJONDT",NTV (Canada) (480p)
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iyFXcDy.png" group-title="General" tvg-id="NTDTVCanada.us@East",NTD TV Canada
+https://live.ntdtv.com/mllive860/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" group-title="General" tvg-id="PrimeAsiaTV.ca@SD" tvg-language="en",Prime Asia TV (1080p)
 http://primeasia.selfip.net/Samsung/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RR7ATr2.png" group-title="General" tvg-id="UvagutTV.ca@SD" tvg-language="en",Uvagut TV (1080p) [Geo-blocked]
@@ -239,22 +251,22 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a
 
 # --- Généraliste (30 channels) ---
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NdCfrtF.png" group-title="Généraliste" tvg-id="ICIRadioCanadaMontrealHD.ca" tvg-resolution="1080p" tvg-language="fr",CBFT-DT - ICI Radio-Canada Télé Montréal HD (Montréal) (1080p)
-https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_5000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3TlTIrd.png" group-title="Généraliste" tvg-id="ICIRadioCanadaAcadie.ca" tvg-language="fr",CBAFT-DT - ICI Radio-Canada Télé Acadie (Moncton) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/NdCfrtF.png" group-title="Généraliste" tvg-id="ICIRadioCanadaMontrealHD.ca" tvg-resolution="1080p" tvg-language="fr",CBFT-DT - ICI Radio-Canada Télé Montréal HD (Montréal) (1080p)
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_5000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hTXZMsX.png" group-title="Généraliste" tvg-id="ICIRadioCanadaEstQuebec.ca" tvg-language="fr",CJBR-DT - ICI Radio-Canada Télé Est-Québec (Rimouski) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/wMQGKoP.png" group-title="Généraliste" tvg-id="ICIRadioCanadaSaguenay.ca" tvg-language="fr",CKTV-DT - ICI Radio-Canada Télé Saguenay-Lac-St-Jean (Saguenay) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aEmwyn6.png" group-title="Généraliste" tvg-id="ICIRadioCanadaQuebec.ca" tvg-language="fr",CBVT-DT - ICI Radio-Canada Télé Québec (Québec) (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hen9czq.png" group-title="Généraliste" tvg-id="ICIRadioCanadaEstrie.ca" tvg-language="fr",CKSH-DT - ICI Radio-Canada Télé Estrie (Sherbrooke) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aEmwyn6.png" group-title="Généraliste" tvg-id="ICIRadioCanadaQuebec.ca" tvg-language="fr",CBVT-DT - ICI Radio-Canada Télé Québec (Québec) (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jjnIzML.png" group-title="Généraliste" tvg-id="ICIRadioCanadaMauricie.ca" tvg-language="fr",CKTM-DT - ICI Radio-Canada Télé Mauricie - Centre-du-Québec (Trois-Rivières) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ExX8Ojc.png" group-title="Généraliste" tvg-id="ICIRadioCanadaMontreal.ca" tvg-language="fr",CBFT-DT - ICI Radio-Canada Télé Montréal (Montréal) (720p)
-https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_3000.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i3xFNPE.png" group-title="Généraliste" tvg-id="ICITelevisionMontreal.ca" tvg-resolution="1080p" tvg-language="en",CFHD-DT - ICI TV (720p)
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PiYf9p0.png" group-title="Généraliste" tvg-id="ICIRadioCanadaOttawa-Gatineau.ca" tvg-language="fr",CBOFT-DT -ICI Radio-Canada Télé Ottawa - Gatineau (Ottawa) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2UOy8xT.png" group-title="Généraliste" tvg-id="ICIRadioCanadaOntario.ca" tvg-language="fr",CBLFT-DT - ICI Radio-Canada Télé Ontario (Toronto) (720p) [Geo-blocked]
@@ -263,52 +275,52 @@ https://rcavlive.akamaized.net/hls/live/704022/cancblft/master_3000.m3u8
 https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kE4Kn4u.png" group-title="Généraliste" tvg-id="ICIRadioCanadaSaskatchewan.ca" tvg-language="fr",CBKFT-DT - ICI Radio-Canada Télé Saskatchewan (Regina) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master_3000.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bfqHfNX.png" group-title="Généraliste" tvg-id="ICIRadioCanadaCB-Yukon.ca" tvg-language="fr",CBUFT-DT - ICI Radio-Canada Télé Colombie-Britannique - Yukon (Vancouver) (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TUBES44.png" group-title="Généraliste" tvg-id="ICIRadioCanadaAlberta.ca" tvg-language="fr",CBXFT-DT - ICI Radio-Canada Télé Alberta (Edmonton) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/AvJwjcQ.jpg" group-title="Généraliste" tvg-id="TVA.ca" tvg-language="en",CFTM-DT - TVA Audio [Geo-blocked]
-https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/05.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaEstQuebec.ca",ICI Tele Est-Quebec (Rimouski) (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ExX8Ojc.png" group-title="Généraliste" tvg-id="ICIRadioCanadaMontreal.ca" tvg-language="fr",CBFT-DT - ICI Radio-Canada Télé Montréal (Montréal) (720p)
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master_3000.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bfqHfNX.png" group-title="Généraliste" tvg-id="ICIRadioCanadaCB-Yukon.ca" tvg-language="fr",CBUFT-DT - ICI Radio-Canada Télé Colombie-Britannique - Yukon (Vancouver) (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaEstrie.ca",ICI Tele Estrie (Sherbrooke) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704016/cancksh/master_3000.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaMauricie.ca",ICI Tele Mauricie (Trois-Rivières) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704021/cancktm/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaEstQuebec.ca",ICI Tele Est-Quebec (Rimouski) (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/AvJwjcQ.jpg" group-title="Généraliste" tvg-id="TVA.ca" tvg-language="en",CFTM-DT - TVA Audio [Geo-blocked]
+https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/05.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AvJwjcQ.jpg" group-title="Généraliste" tvg-id="TVA.ca" tvg-language="en",CFTM-DT - TVA (Adaptative) [Geo-blocked]
 https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaOttawa-Gatineau.ca",ICI Tele Ottawa-Gatineau (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaQuebec.ca",ICI Tele Quebec (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master_2500.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaSaguenay.ca",ICI Tele Saguenay (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704023/cancktv/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaOttawa-Gatineau.ca",ICI Tele Ottawa-Gatineau (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/664046/cancboft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaAcadie.ca",ICI Tele Acadie (Moncton) (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaSaskatchewan.ca",ICI Tele Saskatchewan (Regina) (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaOntario.ca",ICI Tele Ontario (Toronto) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704022/cancblft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaAcadie.ca",ICI Tele Acadie (Moncton) (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaAlberta.ca",ICI Tele Alberta (Edmonton) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaManitoba.ca",ICI Tele Manitoba (Winnipeg) (720p) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaSaskatchewan.ca",ICI Tele Saskatchewan (Regina) (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaCB-Yukon.ca",ICI Tele CB-Yukon (Vancouver) (720p) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rQyoWsy.png" group-title="Généraliste" tvg-id="ICIRadioCanadaManitoba.ca",ICI Tele Manitoba (Winnipeg) (720p) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master_3000.m3u8|X-Forwarded-For=24.37.42.200
 #EXTINF:-1 tvg-logo="https://i.imgur.com/AvJwjcQ.jpg" group-title="Généraliste" tvg-id="TVA.ca" tvg-name="TVA CA" tvg-language="en",TVA (Adaptative) [Geo-blocked]
 https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8|X-Forwarded-For=24.37.42.200
-#EXTINF:-1 tvg-logo="https://i.imgur.com/i3xFNPE.png" group-title="Généraliste" tvg-id="ICITelevisionMontreal.ca" tvg-resolution="1080p" tvg-language="en",CFHD-DT - ICI TV (720p)
-https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 
 # --- Informations Françaises (4 channels) ---
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png" group-title="Informations Françaises" tvg-id="France24.fr",FRANCE 24 FR
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france24.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/public-senat-fr.png" group-title="Informations Françaises" tvg-id="PublicSenat2424.fr",PUBLIC-SÉNAT 24H
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8
-#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMGRANDSREPORTAGEScoul.png" group-title="Informations Françaises" tvg-id="BFMGrandsReportages.fr" tvg-language="en",BFM TV GRANDS REPORTAGES [Geo-blocked]
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-24-fr.png" group-title="Informations Françaises" tvg-id="France24.fr",FRANCE 24 FR
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france24.m3u8
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFM2coul.png" group-title="Informations Françaises" tvg-id="BFM2.fr" tvg-language="en",BFM TV 2 [Geo-blocked]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM2/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMGRANDSREPORTAGEScoul.png" group-title="Informations Françaises" tvg-id="BFMGrandsReportages.fr" tvg-language="en",BFM TV GRANDS REPORTAGES [Geo-blocked]
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?start=LIVE&end=END
 
 # --- Kids (2 channels) ---
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MaFtbM5.png" group-title="Kids" tvg-id="KidoodleTV.ca@SD" tvg-language="en",Kidoodle.TV (1080p)
@@ -321,10 +333,10 @@ https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciO
 https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 
 # --- Lifestyle (2 channels) ---
-#EXTINF:-1 tvg-logo="https://i.imgur.com/A6GXhta.png" group-title="Lifestyle" tvg-id="PBSTravel.us@SD",PBS Travel (1080p)
-https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
 #EXTINF:-1 tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" group-title="Lifestyle" tvg-id="AutenticTravel.de@SD",Autentic Travel (1080p)
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/A6GXhta.png" group-title="Lifestyle" tvg-id="PBSTravel.us@SD",PBS Travel (1080p)
+https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
 
 # --- Locale (2 channels) ---
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Le_Figaro_TV_Id_F_RVB_1b0ecffb64.png" group-title="Locale" tvg-id="ViaGrandParis.fr",LE FIGARO IDF
@@ -341,58 +353,58 @@ http://23.237.104.106:8080/USA_IFC/index.m3u8
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 
 # --- Music (30 channels) ---
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music" tvg-id="MovieMusicbyStingray.ca@HD",Movie Music by Stingray (1080p)
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sF2g7KE.png" group-title="Music" tvg-id="CKNOFM.ca@SD",CKNO-FM (616p)
 https://videostream.jpbgdigital.com/NOWTV.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="Music" tvg-id="MovieMusicbyStingray.ca@HD",Movie Music by Stingray (1080p)
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/IRyFTWq.png" group-title="Music" tvg-id="QelloConcertsbyStingray.ca@SD",Qello Concerts by Stingray (1080p)
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-id="StingrayAlternative.ca@SD",Stingray Alternative (1080p)
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Music" tvg-id="StingrayClassica.ca@SD",Stingray Classica (1080p)
-https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Music" tvg-id="StingrayCityscapes.ca@HD",Stingray Cityscapes (1080p)
+https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Music" tvg-id="StingrayClassicRock.ca@SD",Stingray Classic Rock (1080p)
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Music" tvg-id="StingrayClassica.ca@SD",Stingray Classica (1080p)
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png" group-title="Music" tvg-id="StingrayDJAZZ.ca@SD",Stingray DJAZZ (1080p)
 https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-id="StingrayEasyListening.ca@SD",Stingray Easy Listening (1080p)
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Music" tvg-id="StingrayCozyCafe.ca@HD",Stingray Cozy Cafe (1080p)
+https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6E3wYrb.png" group-title="Music" tvg-id="StingrayEverything80s.ca@SD",Stingray Everything '80s (1080p)
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/GKc7RFz.png" group-title="Music" tvg-id="StingrayiConcerts.ca@HD" tvg-resolution="1080p",Stingray iConcerts HD
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Music" tvg-id="StingrayFlashback70s.ca@SD",Stingray Flashback 70's (1080p)
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Music" tvg-id="StingrayCityscapes.ca@HD",Stingray Cityscapes (1080p)
-https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4xVVKH8.png" group-title="Music" tvg-id="StingrayHolidayHits.ca@SD",Stingray Holiday Hits (1080p)
-https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" group-title="Music" tvg-id="StingrayHolidayscapes.ca@HD",Stingray Holidayscapes (1080p)
-https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Music" tvg-id="StingrayHitList.ca@SD",Stingray Hit List (1080p)
 https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4xVVKH8.png" group-title="Music" tvg-id="StingrayHolidayHits.ca@SD",Stingray Holiday Hits (1080p)
+https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PZhxyIT.png" group-title="Music" tvg-id="StingrayHotCountry.ca@SD",Stingray Hot Country (1080p)
 https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-PtqqxxfI0SgHcNO5YJqxdufqnVtPFwpDvQ&s" group-title="Music" tvg-id="StingrayCozyCafe.ca@HD",Stingray Cozy Cafe (1080p)
-https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-id="StingrayJukeboxOldies.ca@SD",Stingray Jukebox Oldies (1080p)
 https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F9cb4b15c-8244-4499-ae2c-9a92d4cdff6d%2F13895_SHS_Plex_Logos_Holidays_1500x1000_Dark-Background.png" group-title="Music" tvg-id="StingrayHolidayscapes.ca@HD",Stingray Holidayscapes (1080p)
+https://d10cyxntpn0bwm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9TLTLS3.png" group-title="Music" tvg-id="StingrayKaraoke.ca@SD",Stingray Karaoke (1080p)
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/882kd90.png" group-title="Music" tvg-id="StingrayNaturescape.ca@SD",Stingray Naturescape (1080p)
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Music" tvg-id="StingrayNothinBut90s.ca@SD",Stingray Nothin' But 90s (1080p)
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Music" tvg-id="StingrayPopAdult.ca@SD",Stingray Pop Adult (1080p)
 https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" tvg-id="StingrayRomanceLatino.ca@SD",Stingray Romance Latino (1080p)
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Music" tvg-id="StingrayNothinBut90s.ca@SD",Stingray Nothin' But 90s (1080p)
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="Music" tvg-id="StingraySoulStorm.ca@SD",Stingray Soul Storm (1080p)
-https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Music" tvg-id="StingraySmoothJazz.ca@SD",Stingray Smooth Jazz (1080p)
-https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Music" tvg-id="StingrayRememberthe80s.ca@SD",Stingray Remember the 80s
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Music" tvg-id="StingraySmoothJazz.ca@SD",Stingray Smooth Jazz (1080p)
+https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dU1KC3f.png" group-title="Music" tvg-id="StingraySoulStorm.ca@SD",Stingray Soul Storm (1080p)
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ywAN923.png" group-title="Music" tvg-id="StingrayTheSpa.ca@SD",Stingray The Spa (1080p)
 https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mMbntB5.png" group-title="Music" tvg-id="StingrayTodaysKPop.ca@SD",Stingray Today's K-Pop (1080p)
@@ -407,36 +419,36 @@ https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-o
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/trace-latina-fr.png" group-title="Musique" tvg-id="TraceLatina.fr",TRACE LATINA
 https://amg01131-tracetv-tracelatinaes-samsungspain-d7byg.amagi.tv/playlist/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_Madras_02_f8b735e803.png" group-title="Musique" tvg-id="MadrasFMTV.fr" tvg-language="en",MADRAS FM TV
-https://edge17.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/282_540a739064.png" group-title="Musique" tvg-language="en",GÉNÉRATIONS TV
 https://edge11.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_Madras_02_f8b735e803.png" group-title="Musique" tvg-id="MadrasFMTV.fr" tvg-language="en",MADRAS FM TV
+https://edge17.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png" group-title="Musique" tvg-id="BBlackAfrica.fr",BBLACK! AFRICA
-https://edge14.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png" group-title="Musique" tvg-id="BBlackClassik.fr",BBLACK! CLASSIK
-https://edge14.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
+https://edge20.vedge.infomaniak.com/livecast/ik:bblackafrica/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png" group-title="Musique" tvg-id="BBlackCaribbean.fr",BBLACK! CARIBBEAN
-https://edge14.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
+https://edge20.vedge.infomaniak.com/livecast/ik:bblackcaribbean/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JB18vMW/bblack.png" group-title="Musique" tvg-id="BBlackClassik.fr",BBLACK! CLASSIK
+https://edge20.vedge.infomaniak.com/livecast/ik:bblackclassik/manifest.m3u8
 
 # --- News (12 channels) ---
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="News" tvg-id="CityNewsEdmonton.ca@SD" tvg-language="en",CityNews Edmonton
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="News" tvg-id="CityNewsVancouver.ca@SD" tvg-language="en",CityNews Vancouver (720p)
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="News" tvg-id="CityNewsCalgary.ca@SD" tvg-language="en",CityNews Calgary (720p)
-https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="News" tvg-id="CityNewsToronto.ca@SD" tvg-language="en",CityNews Toronto (720p)
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="News" tvg-id="CityNewsCalgary.ca@SD" tvg-language="en",CityNews Calgary (720p)
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="News" tvg-id="CNN.us@HD" tvg-resolution="1080p",CNN HD (720p) [Geo-blocked]
 http://212.5.144.156:8080/cnn/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="News" tvg-id="CBCNewsNetwork.ca@SD" tvg-language="en",CBC News Network (1080p)
-https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/HLN_%28TV_network%29_2017_logo.svg/960px-HLN_%28TV_network%29_2017_logo.svg.png" group-title="News" tvg-id="HLN.us@SD",HLN (1080p)
 http://23.237.104.106:8080/USA_HLN/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" group-title="News" tvg-id="FoxNewsChannel.us@SD" tvg-language="en",Fox News Channel [Geo-blocked]
-https://p14.usnlive.com/stream/foxnews.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="News" tvg-id="CBCNewsNetwork.ca@SD" tvg-language="en",CBC News Network (1080p)
+https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="News" tvg-id="ProbashiTVNews.ca@SD" tvg-language="en",Probashi TV News (1080p)
 http://158.69.24.53:8080/probashi_tv/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" group-title="News" tvg-id="FoxNewsChannel.us@SD" tvg-language="en",Fox News Channel [Geo-blocked]
+https://p14.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-logo="https://en.tvpunjab.com/storage/2022/03/logo-2022.png" group-title="News" tvg-id="TVPunjab.ca@SD" tvg-language="en",TV Punjab (720p) [Geo-blocked]
 https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" group-title="News" tvg-id="HamdardTV.ca@SD" tvg-language="en",Hamdard TV (1080p)
@@ -445,10 +457,10 @@ https://tv.hamdardtv.com/hamdard/index.m3u8
 https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
 
 # --- Outdoor (2 channels) ---
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" group-title="Outdoor" tvg-id="WildTV.ca@SD" tvg-language="en",Wild TV (1080p)
-https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="Outdoor" tvg-id="OutdoorChannel.us@HD" tvg-resolution="1080p" tvg-language="en",Outdoor Channel HD (720p)
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" group-title="Outdoor" tvg-id="WildTV.ca@SD" tvg-language="en",Wild TV (1080p)
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 # --- Outdoor;Sports (1 channels) ---
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Outdoor;Sports" tvg-id="RedBullTV.at@US" tvg-language="en",Red Bull TV US (1080p)
@@ -469,18 +481,18 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?start=LIVE&end=E
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMlittoralcoul.png" group-title="Régionale" tvg-id="BFMGrandLittoral.fr",BFM GRAND LITTORAL [Geo-blocked]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?start=LIVE&end=END
-#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMmarseillecoul.png" group-title="Régionale" tvg-id="ProvenceAzur.fr",BFM MARSEILLE PROVENCE [Geo-blocked]
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMnicecoul.png" group-title="Régionale" tvg-id="AzurTV.fr",BFM NICE COTE D'AZUR [Geo-blocked]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?start=LIVE&end=END
-#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdicialpescoul.png" group-title="Régionale" tvg-id="DiciTvAlpes.fr",BFM DICI ALPES DU SUD [Geo-blocked]
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMtouloncoul.png" group-title="Régionale" tvg-id="VarAzur.fr",BFM TOULON VAR [Geo-blocked]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?start=LIVE&end=END
-#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdiciHPcoul.png" group-title="Régionale" tvg-id="DiciTvProvence.fr",BFM DICI HAUTE PROVENCE [Geo-blocked]
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMalsacecoul.png" group-title="Régionale" tvg-id="Alsace20.fr",BFM ALSACE [Geo-blocked]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdiciHPcoul.png" group-title="Régionale" tvg-id="DiciTvProvence.fr",BFM DICI HAUTE PROVENCE [Geo-blocked]
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMmarseillecoul.png" group-title="Régionale" tvg-id="ProvenceAzur.fr",BFM MARSEILLE PROVENCE [Geo-blocked]
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMdicialpescoul.png" group-title="Régionale" tvg-id="DiciTvAlpes.fr",BFM DICI ALPES DU SUD [Geo-blocked]
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?start=LIVE&end=END
 #EXTINF:-1 tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/img300BFMnormandiecoul.png" group-title="Régionale" tvg-id="LaChaineNormande.fr",BFM NORMANDIE [Geo-blocked]
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?start=LIVE&end=END
 
@@ -501,20 +513,20 @@ http://212.102.60.80/Infosport/index.m3u8
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingtrot.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacingGalop.fr",EQUIDIA RACING GALOP
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racinggalop.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacingMag.fr",EQUIDIA RACING MAG
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingmag.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing1.fr",EQUIDIA RACING 1
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing1.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing2.fr",EQUIDIA RACING 2
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing2.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacingMag.fr",EQUIDIA RACING MAG
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racingmag.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing3.fr",EQUIDIA RACING 3
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing3.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing2.fr",EQUIDIA RACING 2
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing2.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing6.fr",EQUIDIA RACING 6
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing6.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing4.fr",EQUIDIA RACING 4
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing4.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing5.fr",EQUIDIA RACING 5
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing5.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing6.fr",EQUIDIA RACING 6
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing6.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing7.fr",EQUIDIA RACING 7
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/equidia/equidia-racing7.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Sport Multiplex" tvg-id="EquidiaRacing8.fr",EQUIDIA RACING 8
@@ -531,48 +543,50 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 # --- Sports (8 channels) ---
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports" tvg-id="BigTenNetwork.us@SD",Big Ten Network (720p)
 http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nt9B6jx.png" group-title="Sports" tvg-id="HardKnocks.ca@SD",Hard Knocks (1080p) [Not 24/7] [Geo-blocked]
-https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="Sports" tvg-id="NFLNetwork.us@SD",NFL Network (1080p)
-http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xwntWOP.png" group-title="Sports" tvg-id="TheCowboyChannelCanada.ca@SD",The Cowboy Channel Canada (1080p)
-https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Sports" tvg-id="FIFAPlus.uk@UnitedStates",FIFA+ United States (720p)
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports" tvg-id="WillowSports.us@SD",Willow Sports (1080p)
-https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports" tvg-id="TSNTheOcho.ca@SD",TSN The Ocho (1080p)
-https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="Sports" tvg-id="NFLNetwork.us@SD",NFL Network (1080p)
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Sports" tvg-id="GamePlus.ca@SD",Game+ (720p)
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xwntWOP.png" group-title="Sports" tvg-id="TheCowboyChannelCanada.ca@SD",The Cowboy Channel Canada (1080p)
+https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" group-title="Sports" tvg-id="TSNTheOcho.ca@SD",TSN The Ocho (1080p)
+https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Sports" tvg-id="WillowSports.us@SD",Willow Sports (1080p)
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nt9B6jx.png" group-title="Sports" tvg-id="HardKnocks.ca@SD",Hard Knocks (1080p) [Not 24/7] [Geo-blocked]
+https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8
 
 # --- Style de vie/Pratique (3 channels) ---
-#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/241_21651551ee.png" group-title="Style de vie/Pratique" tvg-id="FashionTV.fr" tvg-language="en",FASHION TV
-https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_thumbnail_COULEUR_edd99e7eee.png" group-title="Style de vie/Pratique" tvg-language="en",MIEUX TV
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/mieux.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Style de vie/Pratique",INA
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/ina.m3u8
+#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/241_21651551ee.png" group-title="Style de vie/Pratique" tvg-id="FashionTV.fr" tvg-language="en",FASHION TV
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 
 # --- Séries et Divertissements (8 channels) ---
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Logo_Le_Meilleurd_Arthur_colored_3f4b333562.png" group-title="Séries et Divertissements" tvg-id="le-meilleur-d-arthur",LE MEILLEUR D'ARTHUR
 https://amg02393-awpg-amg02393c2-rakuten-uk-2464.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdarthur-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg" group-title="Séries et Divertissements" tvg-id="enquetes-de-choc-fast-media",ENQUÊTES DE CHOC
+https://rakutenaa-fastmedia-enquetesdechoc-rakuten-wf6ya.amagi.tv/playlist/rakutenAA-fastmedia-enquetesdechoc-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/tv5-monde-fr.png" group-title="Séries et Divertissements" tvg-id="TV5Monde.fr" tvg-language="en",TV5MONDE FBSM [Geo-blocked]
 https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9rmSGqP/frsr.png" group-title="Séries et Divertissements" tvg-id="FranceTVSeries.fr" tvg-language="en",FRANCE TV SÉRIES
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/series.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Séries et Divertissements" tvg-id="FR300010HD",SONY ONE THE BLACKLIST
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg" group-title="Séries et Divertissements" tvg-id="enquetes-de-choc-fast-media",ENQUÊTES DE CHOC
-https://rakutenaa-fastmedia-enquetesdechoc-rakuten-wf6ya.amagi.tv/playlist/rakutenAA-fastmedia-enquetesdechoc-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/MMpFXQL/gong.jpg" group-title="Séries et Divertissements" tvg-id="Gong.fr",GONG
-https://amg01596-gongnetworks-gong-samsungfr-2q4y3.amagi.tv/playlist/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/mgg-tv-fr.png" group-title="Séries et Divertissements" tvg-id="FRBC3900003ZH",MGG E-SPORT
 https://d1mdvi698umja9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kuib43fy5umqi-ssai-prd/mgg.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/MMpFXQL/gong.jpg" group-title="Séries et Divertissements" tvg-id="Gong.fr",GONG
+https://amg01596-gongnetworks-gong-samsungfr-2q4y3.amagi.tv/playlist/amg01596-gongnetworks-gong-samsungfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_POPCORN_emission_Logo_Reproduction_8ad41ad83b.png" group-title="Séries et Divertissements",POPCORN
 https://dyc8bdiow0oz1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qique82ecf5q8/pcorn.m3u8
 
 # --- TNT (14 channels) ---
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png" group-title="TNT" tvg-id="France5.fr",FRANCE 5
+https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-2-fr.png" group-title="TNT" tvg-id="France2.fr",FRANCE 2
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france2.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-3-fr.png" group-title="TNT" tvg-id="France3.fr",FRANCE 3
@@ -583,8 +597,6 @@ https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france4.
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/arte.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/lcp-fr.png" group-title="TNT" tvg-id="LaChaineParlementaire.fr",LCP
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/lcpps.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/france-5-fr.png" group-title="TNT" tvg-id="France5.fr",FRANCE 5
-https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/france5.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/franceinfo-fr.png" group-title="TNT" tvg-id="FranceInfo.fr",FRANCE INFO
 https://raw.githubusercontent.com/schumijo/iptv/main/playlists/francetv/franceinfo.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/t18-fr.png" group-title="TNT" tvg-id="T18.fr",T18
@@ -606,97 +618,101 @@ https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ydf6WFN.jpeg" group-title="Thématique" tvg-id="Témoin.ca",Témoin (En Débrouillage) [Geo-blocked]
 https://temoindirect.akamaized.net/no/V-MOICIE/V-MOICIE.isml/V-MOICIE.m3u8
 
+# --- True Crime (1 channels) ---
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/1c956b18-3efb-4cb4-9131-f89fc43c8344/Jail_channel_logo_4c_1500x1000RDX.png" group-title="True Crime" tvg-id="6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d" tvg-name="JAIL",JAIL [Geo-blocked]
+https://jmp2.uk/plex-6430aa45fc3be5947780904e-6ab5681e177d989ab41dfd4d.m3u8
+
 # --- Uncategorized (48 channels) ---
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="MrBeanAnimated.uk@FR",Banijay Mr Bean Animé (1080p)
-https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",BBC Top Gear France (1080p)
 https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Beyblade (1080p)
-https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="MrBeanAnimated.uk@FR",Banijay Mr Bean Animé (1080p)
+https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="CGTNFrench.cn@SD" tvg-language="fr",CGTN Français (1080p)
 https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Drive TV (1080p)
+https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Beyblade (1080p)
+https://amg01796-amg01796c6-rakuten-fr-5334.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladefr-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise DeGrassi la nouvelle génération (720p)
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883113
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise Binge Watch France (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Enquetes de Choc (1080p)
 https://fastmedia-enquetesdechoc-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Drive TV (1080p)
-https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise DeGrassi la nouvelle génération (720p)
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883113
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise Z Nation France (720p)
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",France 24 FAST English (1080p)
-https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise Les Routes du Paradis (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883083
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise Z Nation France (720p)
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",FilmRise Séries France (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Le Meilleur de la TV Realite (1080p)
-https://amg02393-awpg-amg02393c4-rakuten-uk-3886.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdelatvrealite-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Homicide la chaîne du fait divers (1080p)
-https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Les Anges (1080p)
-https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",France 24 FAST English (1080p)
+https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",ITV Un Village Français (1080p)
 https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",INA Ardivision (1080p)
-https://fast-rakuten.okast.tv/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8?bpkio_sessionid=10b1f225c17-283beac9-83ea-431d-a988-4b1dd24869e1&bpkio_serviceid=fa2e8c4385712f9a3b579747e448699c&category=all
+https://fast-rakuten.okast.tv/channels/34d82f76-b51f-4bf5-9b35-769fb5904e79/a4226699-b685-4f5d-9cb6-2a6cac14c377/media_.m3u8?bpkio_sessionid=10e1d164e17-0821a3d5-eec8-4662-b210-5f875cbefbef&bpkio_serviceid=fa2e8c4385712f9a3b579747e448699c&category=all
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Homicide la chaîne du fait divers (1080p)
+https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Le Meilleur de la TV Realite (1080p)
+https://amg02393-awpg-amg02393c4-rakuten-uk-3886.playouts.now.amagi.tv/playlist/amg02393-awpg-lemeilleurdelatvrealite-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Les Anges (1080p)
+https://amg02393-awpg-amg02393c5-rakuten-uk-2463.playouts.now.amagi.tv/playlist/amg02393-awpg-lesanges-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",MyTime Movie Network France (1080p)
+https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Motus La Chaîne (1080p)
 https://rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv/playlist/rakutenAA-fastmedia-motuslachaine-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="NewsWorld.hk@FAST" tvg-language="en",NewsWorld (1080p)
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Qui Veut Gagner Des Millions La Chaîne (1080p)
-https://amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="NatureTime.ca@France",Nature Time France (1080p)
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",MyTime Movie Network France (1080p)
-https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="ReutersTV.us@SD",Reuters (1080p)
-https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Televisa Telenovela Channel (720p)
-https://televisa-telenovelas-3-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Qui Veut Gagner Des Millions La Chaîne (1080p)
+https://amg02393-awpg-amg02393c1-rakuten-uk-2461.playouts.now.amagi.tv/playlist/amg02393-awpg-quiveutgagnerdesmillions-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Rakuten TV Viki Europe (720p)
 https://newidco-rakutenviki-2-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="ReutersTV.us@SD",Reuters (1080p)
+https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Revry Europe (Frequency backend) (720p)
 https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="QwestTV.fr@SD" tvg-language="en",Qwest TV (1080p)
 https://rakutenaa-qwestjazz-rakuten-7enhv.amagi.tv/playlist/rakutenAA-qwestjazz-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-language="en",Televisa Telenovela Channel (720p)
+https://televisa-telenovelas-3-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="TraceUrban.fr@SD",Trace Urban (1080p)
 https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Vevo Hip-Hop et RnB (1080p)
-https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="VevoPop.us@SD",Vevo Pop (1080p)
-https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Travelxp France (720p)
 https://travelxp-travelxp-4-fr.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Wasabi la chaîne anime (1080p)
-https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Vogue Europe (720p)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883060
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Vevo Hip-Hop et RnB (1080p)
+https://amg00056-amg00056c14-rakuten-fr-3244.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevohiphopandrbfr-rakutenfr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Wasabi la chaîne anime (1080p)
+https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="VevoPop.us@SD",Vevo Pop (1080p)
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="FrequenceNovelas.fr@SD",Zylo Fréquence Novelas (1080p)
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="EmotionL.fr@SD",Zylo Emotion' L (1080p)
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized",Y'a Que La Vérité Qui Compte La Chaîne (1080p)
 https://rakutenaa-fastmedia-yaquelaverite-rakuten-81p2x.amagi.tv/playlist/rakutenAA-fastmedia-yaquelaverite-rakuten/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="ScreamIN.fr@SD",Zylo ScreamIN (1080p)
-https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="IntoCrime.fr@SD",Zylo Into Crime (1080p)
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Uncategorized" tvg-country="FR" tvg-language="en",Cannes Lérins TV (1080p)
-https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="Uncategorized" tvg-country="CA" tvg-language="fr",Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT) [Geo-blocked]
-https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png" group-title="Uncategorized" tvg-id="ScreamIN.fr@SD",Zylo ScreamIN (1080p)
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
 #EXTINF:-1 group-title="Uncategorized" tvg-country="FR",France 24 French (720p)
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="Uncategorized" tvg-country="FR" tvg-language="en",Brionnais TV (720p)
-https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="Uncategorized" tvg-country="CA" tvg-language="fr",Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT) [Geo-blocked]
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="Uncategorized" tvg-country="FR" tvg-language="en",Cannes Lérins TV (1080p)
+https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="Uncategorized" tvg-country="CA",LCN [Geo-blocked]
 https://tvalive.akamaized.net/hls/live/2014213/tvan01/tvan01.m3u8?checkedby:iptvcat.com
-#EXTINF:-1 group-title="Uncategorized" tvg-country="CA",Noovo Cinéma (1080p)
-https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="Uncategorized" tvg-country="FR" tvg-language="en",Brionnais TV (720p)
+https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="Uncategorized" tvg-country="CA",Noovo Comédies (1080p)
 https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 group-title="Uncategorized" tvg-country="CA",Noovo Cinéma (1080p)
+https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="Uncategorized" tvg-country="CA" tvg-language="fr",Noovo Téléréalités (1080p)
 https://d29qczaufx5vc3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dxg2k6h0o2l6i/Noovo_Telerealites.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 group-title="Uncategorized" tvg-country="CA" tvg-language="en",TVA [Geo-blocked]
